@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:ostad_flutter_13_google_map/home_screen.dart';
+import 'package:ostad_flutter_13_google_map/my_location_screen.dart';
 
 void main(){
   runApp(GoogleMapsDemo());
@@ -12,7 +13,7 @@ class GoogleMapsDemo extends StatelessWidget {
   Widget build(BuildContext context) {
     return const MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: HomeScreen(),
+      home: MyLocationScreen(),
     );
   }
 }
